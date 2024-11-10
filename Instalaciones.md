@@ -4,8 +4,11 @@
  2. Instalar dependencias
 
 ```
-npm install
+    npm install
+```
 o
-yarn install
+```
+    yarn install
 ````
+
  3. Ejecutar npm install

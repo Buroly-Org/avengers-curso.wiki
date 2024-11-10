@@ -6,7 +6,7 @@
 ```
 npm install
 ```
-        o
+o
 ```
 yarn install
 ````
